@@ -7,3 +7,4 @@ __pycache__/
 Thumbs.db
 data/memory/*.json
 *.log
+_patch_backups/

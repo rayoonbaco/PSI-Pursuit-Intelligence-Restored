@@ -1,6 +1,11 @@
 from __future__ import annotations
 
-ILGA_PUBLIC_ACT='https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491'
+ILGA_FOUNDATION_PUBLIC_ACT='https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491'
+ILGA_CURRENT_AMENDMENT='https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0395'
+ILGA_PUBLIC_ACT=ILGA_FOUNDATION_PUBLIC_ACT  # Backward-compatible alias.
+CURRENT_LAW_AS_OF='2026-09-04'
+CURRENT_LAW_TITLE='SB 1570 / P.A. 103-0491, as amended by P.A. 104-0395'
+AMENDMENT_SUMMARY=('Effective July 1, 2025, P.A. 104-0395 provides that a municipality receiving one Phase I response may proceed with Phase II for that single respondent if the municipality, in its discretion, finds proceeding to be in its best interest.')
 
 COMMERCIAL_AVENUES={
     'MUNICIPAL_SINGLE_CONTRACT':{
@@ -63,10 +68,14 @@ def build_bill_xray_lens(record, lens):
     if owner not in {'Municipality','K-12'}:
         return {
             'applicable':False,
-            'title':'SB 1570 / Public Act 103-0491',
+            'title':CURRENT_LAW_TITLE,
             'status':'SEPARATE AUTHORITY REQUIRED',
             'reason':'This Bill X-Ray lens does not transfer municipal or school authority to other Illinois public owners.',
-            'source_url':ILGA_PUBLIC_ACT,
+            'source_url':ILGA_CURRENT_AMENDMENT,
+            'foundation_source_url':ILGA_FOUNDATION_PUBLIC_ACT,
+            'current_law_source_url':ILGA_CURRENT_AMENDMENT,
+            'current_law_as_of':CURRENT_LAW_AS_OF,
+            'amendment_summary':AMENDMENT_SUMMARY,
             'commercial_avenues':['SEPARATE_AUTHORITY'],
             'decision_effect':'NONE — verify owner-specific authority first.'
         }
@@ -94,6 +103,7 @@ def build_bill_xray_lens(record, lens):
         triggers.append({'label':'NOTICE BEFORE RFP','meaning':'If municipal design-build is selected, notice of intent must be published online at least 14 days before the RFP.','watch_for':'notice of intent · design-build notice · procurement calendar','class':'STATUTORY FACT'})
         triggers.append({'label':'SCOPE / PERFORMANCE CRITERIA','meaning':'The municipality develops project scope and performance criteria with qualified professional assistance.','watch_for':'architect/engineer engagement · scope criteria · performance criteria · professional-services action','class':'STATUTORY FACT'})
         triggers.append({'label':'CONFLICT BOUNDARY','meaning':'A design professional helping prepare scope/performance criteria may not participate in a design-build entity proposal for that project.','watch_for':'who is defining scope · adviser identity · proposed team overlap','class':'STATUTORY FACT'})
+        triggers.append({'label':'ONE-RESPONSE PHASE I PATH','meaning':'The ordinary Phase II shortlist remains 2 to 6 entities. If only one Phase I response is received, the municipality may proceed with that single respondent when it finds proceeding to be in its best interest.','watch_for':'Phase I response count · written best-interest determination · decision to proceed to Phase II','class':'CURRENT LAW · P.A. 104-0395'})
     else:
         triggers.append({'label':'SEPARATE SCHOOL FRAMEWORK','meaning':'The school-district pathway is parallel but legally separate from the municipal pathway.','watch_for':'district board action · school capital planning · owner-specific design-build steps','class':'STATUTORY FACT'})
 
@@ -113,10 +123,13 @@ def build_bill_xray_lens(record, lens):
 
     return {
         'applicable':True,
-        'title':'SB 1570 / Public Act 103-0491',
+        'title':CURRENT_LAW_TITLE,
         'status':'BILL X-RAY LENS ACTIVE',
         'authority':authority,
         'law_change':law_change,
+        'law_status':'CURRENT LAW CHECKED THROUGH P.A. 104-0395',
+        'current_law_as_of':CURRENT_LAW_AS_OF,
+        'amendment_summary':AMENDMENT_SUMMARY,
         'field_meaning':field_meaning,
         'maturity':clock.get('maturity','NOT CLASSIFIED'),
         'horizon':clock.get('horizon','UNKNOWN'),
@@ -130,7 +143,9 @@ def build_bill_xray_lens(record, lens):
         ],
         'next_move':next_move,
         'next_question':clock.get('next_human_question') or 'What public fact would materially change this pursuit decision?',
-        'source_url':ILGA_PUBLIC_ACT,
+        'source_url':ILGA_CURRENT_AMENDMENT,
+        'foundation_source_url':ILGA_FOUNDATION_PUBLIC_ACT,
+        'current_law_source_url':ILGA_CURRENT_AMENDMENT,
         'commercial_avenues':commercial_avenues(record,owner,level),
         'evidence_rule':'Bill X-Ray explains the rule; PSI must still prove the owner-specific facts. This lens is non-scoring and cannot increase confidence by itself.',
         'decision_effect':'CONTEXT / CONSTRAINT — never evidence substitution.'
@@ -155,8 +170,13 @@ def build_bill_growth_map(records):
         avenues.append({'id':key,**definition,'matches':matches})
     return {
         'title':'What the Bill Opened Up',
-        'thesis':'SB 1570 created new municipal and school design-build authority. PSI turns that legal change into owner-specific opportunities, timing signals and next moves.',
-        'source_url':ILGA_PUBLIC_ACT,
+        'thesis':'SB 1570 created municipal and school design-build authority. P.A. 104-0395 later updated the municipal selection path; PSI applies the current-law lens to owner-specific opportunities, timing signals and next moves.',
+        'source_url':ILGA_CURRENT_AMENDMENT,
+        'foundation_source_url':ILGA_FOUNDATION_PUBLIC_ACT,
+        'current_law_source_url':ILGA_CURRENT_AMENDMENT,
+        'current_law_as_of':CURRENT_LAW_AS_OF,
+        'law_status':'CURRENT LAW CHECKED THROUGH P.A. 104-0395',
+        'amendment_summary':AMENDMENT_SUMMARY,
         'avenues':avenues,
         'decision_effect':'NON-SCORING STRATEGY MAP — current opportunity evidence remains controlling.'
     }
