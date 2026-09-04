@@ -15,7 +15,7 @@ from engine.evidence_engine import build_evidence_chain
 from engine.requirement_intelligence import build_requirement_intelligence
 from engine.regulatory_engine import attach_regulatory_path
 from engine.opportunity_clock import attach_opportunity_clock
-from engine.bill_xray_lens import attach_bill_xray_lens
+from engine.bill_xray_lens import attach_bill_xray_lens, build_bill_growth_map
 from engine.funding_engine import attach_funding_intelligence
 from engine.tom_judgment import attach_tom_judgment
 from engine.qualification_engine import build_qualification_intelligence
@@ -52,7 +52,7 @@ LAST_HUNT_STATUS=[]
 MEMORY_PATH=os.path.join(RUNTIME_DIR,'opportunity_history.json')
 SOURCE_LEARNING_PATH=os.path.join(RUNTIME_DIR,'source_learning_history.json')
 STATE_MANIFEST=initialize_state(RUNTIME_DIR, ROOT, STATE_IMPORT_DIR, os.path.join(ROOT, PROFILE['operator']['judgment_profile']))
-PASS_LABEL='Pass 24.3.2 — Tom Carey Zero-Noise Surface / Tom Release Candidate 4.2.2'
+PASS_LABEL='Pass 25.2.1 — Record-Specific Tom Meaning Audit / Tom Release Candidate 4.3.6'
 SIGNAL_REGISTRY=profile_path(ROOT, PROFILE, 'signal_registry')
 HUNT_CACHE=profile_path(ROOT, PROFILE, 'hunt_cache')
 MATCH_POLICY={'jurisdiction_name':PROFILE['jurisdiction']['name'],'jurisdiction_code':PROFILE['jurisdiction']['code'],'max_project_value':PROFILE['limits']['max_project_value'],'operator_name':PROFILE['operator']['display_name']}
@@ -185,6 +185,7 @@ def build_payload(live_items=None, source_status=None, include_verified=True, co
     return {
         'opportunities':ranked,
         'early_signals':early,
+        'bill_growth_map':build_bill_growth_map(early),
         'rejected_stories':rejected_stories,
         'metrics':metrics,
         'capability_graph':caps,
