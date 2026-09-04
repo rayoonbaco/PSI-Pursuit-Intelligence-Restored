@@ -2,6 +2,54 @@ from __future__ import annotations
 
 ILGA_PUBLIC_ACT='https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491'
 
+COMMERCIAL_AVENUES={
+    'MUNICIPAL_SINGLE_CONTRACT':{
+        'label':'MUNICIPAL SINGLE-CONTRACT DESIGN-BUILD',
+        'meaning':'A municipality may consider one design-build entity with single-contract responsibility for design and construction.',
+        'tom_play':'Find eligible municipal needs while scope, funding and delivery are still forming.'},
+    'FUNDING_TO_PROJECT':{
+        'label':'FUNDING-TO-PROJECT CONVERSION',
+        'meaning':'Visible financing movement can reveal a durable need before an executable project or delivery path is settled.',
+        'tom_play':'Connect the money signal to the physical need, decision owner and next governing-body action.'},
+    'PROGRAM_PORTFOLIO':{
+        'label':'PROGRAM + PORTFOLIO FORMATION',
+        'meaning':'Integrated delivery can support a broader program conversation instead of waiting for isolated repair bids.',
+        'tom_play':'Test whether multiple assets, facilities or deferred needs can become one coherent capital program.'},
+    'PRE_RFP_FORMATION':{
+        'label':'PRE-RFP PROJECT FORMATION',
+        'meaning':'Need, planning, funding and scope activity may become visible before formal procurement begins.',
+        'tom_play':'Identify who controls the next decision and whether the delivery path remains genuinely open.'},
+    'QUALIFICATION_FIRST':{
+        'label':'QUALIFICATION-FIRST POSITIONING',
+        'meaning':'The law exposes the proof a design-build team will eventually need, allowing preparation before formal competition.',
+        'tom_play':'Assemble comparable work, personnel, capacity, bonding, insurance and conflict clearance early.'},
+    'SCHOOL_PARALLEL_PATH':{
+        'label':'SEPARATE K–12 DESIGN-BUILD PATHWAY',
+        'meaning':'Public Act 103-0491 created a parallel but separate framework for Illinois school districts.',
+        'tom_play':'Hunt district facilities and capital records, then apply school-specific authority rather than municipal rules.'},
+    'SEPARATE_AUTHORITY':{
+        'label':'SEPARATE AUTHORITY REQUIRED',
+        'meaning':'This market remains strategically important, but municipal SB 1570 authority does not transfer to this owner.',
+        'tom_play':'Use the owner-specific aviation, transit, park, county or other procurement authority.'},
+}
+
+
+def commercial_avenues(record, owner, level):
+    """Map observed evidence to business avenues without changing score or confidence."""
+    if owner=='K-12':
+        return ['SCHOOL_PARALLEL_PATH','PRE_RFP_FORMATION'] if level and level<5 else ['SCHOOL_PARALLEL_PATH']
+    if owner!='Municipality':
+        return ['SEPARATE_AUTHORITY']
+    avenues=['MUNICIPAL_SINGLE_CONTRACT']
+    funding=(record.get('funding_intelligence') or {}).get('state','UNKNOWN')
+    if str(funding).upper()!='UNKNOWN': avenues.append('FUNDING_TO_PROJECT')
+    text=' '.join(str(record.get(k) or '') for k in ('title','need_statement','summary','signals','tags')).lower()
+    if any(term in text for term in ('multiple facilities','portfolio','program','district-wide','multi-year')):
+        avenues.append('PROGRAM_PORTFOLIO')
+    if 1 <= level < 5: avenues.append('PRE_RFP_FORMATION')
+    if level >= 3: avenues.append('QUALIFICATION_FIRST')
+    return avenues
+
 
 def build_bill_xray_lens(record, lens):
     """Translate SB 1570 from statute -> observable field evidence -> human question.
@@ -19,6 +67,7 @@ def build_bill_xray_lens(record, lens):
             'status':'SEPARATE AUTHORITY REQUIRED',
             'reason':'This Bill X-Ray lens does not transfer municipal or school authority to other Illinois public owners.',
             'source_url':ILGA_PUBLIC_ACT,
+            'commercial_avenues':['SEPARATE_AUTHORITY'],
             'decision_effect':'NONE — verify owner-specific authority first.'
         }
 
@@ -82,6 +131,7 @@ def build_bill_xray_lens(record, lens):
         'next_move':next_move,
         'next_question':clock.get('next_human_question') or 'What public fact would materially change this pursuit decision?',
         'source_url':ILGA_PUBLIC_ACT,
+        'commercial_avenues':commercial_avenues(record,owner,level),
         'evidence_rule':'Bill X-Ray explains the rule; PSI must still prove the owner-specific facts. This lens is non-scoring and cannot increase confidence by itself.',
         'decision_effect':'CONTEXT / CONSTRAINT — never evidence substitution.'
     }
@@ -91,3 +141,22 @@ def attach_bill_xray_lens(records,lens):
     for record in records:
         record['bill_xray_lens']=build_bill_xray_lens(record,lens)
     return records
+
+
+def build_bill_growth_map(records):
+    """Public, non-scoring map from enacted authority to current evidence-backed pursuits."""
+    avenues=[]
+    for key, definition in COMMERCIAL_AVENUES.items():
+        matches=[]
+        for record in records:
+            bx=record.get('bill_xray_lens') or {}
+            if key in (bx.get('commercial_avenues') or []):
+                matches.append({'id':record.get('id'),'buyer':record.get('buyer'),'title':record.get('title'),'recommendation':record.get('recommendation'),'source_url':record.get('source_url')})
+        avenues.append({'id':key,**definition,'matches':matches})
+    return {
+        'title':'What the Bill Opened Up',
+        'thesis':'SB 1570 created new municipal and school design-build authority. PSI turns that legal change into owner-specific opportunities, timing signals and next moves.',
+        'source_url':ILGA_PUBLIC_ACT,
+        'avenues':avenues,
+        'decision_effect':'NON-SCORING STRATEGY MAP — current opportunity evidence remains controlling.'
+    }
