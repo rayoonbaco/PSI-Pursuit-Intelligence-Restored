@@ -237,7 +237,7 @@
             "matched_signals": [
               "capital development"
             ],
-            "days_to_sunset": 120
+            "days_to_sunset": 119
           }
         ],
         "direct_rules": [
@@ -812,7 +812,7 @@
             "matched_signals": [
               "capital development"
             ],
-            "days_to_sunset": 120
+            "days_to_sunset": 119
           },
           {
             "id": "IL-PUBLIC-BOND",
@@ -1483,7 +1483,7 @@
             "matched_signals": [
               "capital development"
             ],
-            "days_to_sunset": 120
+            "days_to_sunset": 119
           }
         ],
         "direct_rules": [
@@ -3570,7 +3570,7 @@
             "last_checked": "2026-09-01",
             "relevance": 4,
             "matched_signals": [],
-            "days_to_sunset": 120
+            "days_to_sunset": 119
           }
         ],
         "direct_rules": [],
@@ -4607,6 +4607,11 @@
         "next_move": "INVESTIGATE PROJECT FORMATION",
         "next_question": "Has the funding action been approved, and has this need entered an active project-planning workstream?",
         "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491",
+        "commercial_avenues": [
+          "MUNICIPAL_SINGLE_CONTRACT",
+          "FUNDING_TO_PROJECT",
+          "PRE_RFP_FORMATION"
+        ],
         "evidence_rule": "Bill X-Ray explains the rule; PSI must still prove the owner-specific facts. This lens is non-scoring and cannot increase confidence by itself.",
         "decision_effect": "CONTEXT / CONSTRAINT \u2014 never evidence substitution."
       },
@@ -5577,6 +5582,9 @@
         "status": "SEPARATE AUTHORITY REQUIRED",
         "reason": "This Bill X-Ray lens does not transfer municipal or school authority to other Illinois public owners.",
         "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491",
+        "commercial_avenues": [
+          "SEPARATE_AUTHORITY"
+        ],
         "decision_effect": "NONE \u2014 verify owner-specific authority first."
       },
       "executive_decision": {
@@ -6569,6 +6577,12 @@
         "next_move": "INVESTIGATE PROJECT FORMATION",
         "next_question": "Is money forming, and is the delivery method still genuinely open?",
         "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491",
+        "commercial_avenues": [
+          "MUNICIPAL_SINGLE_CONTRACT",
+          "FUNDING_TO_PROJECT",
+          "PROGRAM_PORTFOLIO",
+          "PRE_RFP_FORMATION"
+        ],
         "evidence_rule": "Bill X-Ray explains the rule; PSI must still prove the owner-specific facts. This lens is non-scoring and cannot increase confidence by itself.",
         "decision_effect": "CONTEXT / CONSTRAINT \u2014 never evidence substitution."
       },
@@ -7564,6 +7578,9 @@
         "status": "SEPARATE AUTHORITY REQUIRED",
         "reason": "This Bill X-Ray lens does not transfer municipal or school authority to other Illinois public owners.",
         "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491",
+        "commercial_avenues": [
+          "SEPARATE_AUTHORITY"
+        ],
         "decision_effect": "NONE \u2014 verify owner-specific authority first."
       },
       "executive_decision": {
@@ -8417,6 +8434,9 @@
         "status": "SEPARATE AUTHORITY REQUIRED",
         "reason": "This Bill X-Ray lens does not transfer municipal or school authority to other Illinois public owners.",
         "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491",
+        "commercial_avenues": [
+          "SEPARATE_AUTHORITY"
+        ],
         "decision_effect": "NONE \u2014 verify owner-specific authority first."
       },
       "executive_decision": {
@@ -8556,6 +8576,138 @@
       }
     }
   ],
+  "bill_growth_map": {
+    "title": "What the Bill Opened Up",
+    "thesis": "SB 1570 created new municipal and school design-build authority. PSI turns that legal change into owner-specific opportunities, timing signals and next moves.",
+    "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/103-0491",
+    "avenues": [
+      {
+        "id": "MUNICIPAL_SINGLE_CONTRACT",
+        "label": "MUNICIPAL SINGLE-CONTRACT DESIGN-BUILD",
+        "meaning": "A municipality may consider one design-build entity with single-contract responsibility for design and construction.",
+        "tom_play": "Find eligible municipal needs while scope, funding and delivery are still forming.",
+        "matches": [
+          {
+            "id": "EARLY-BUCKLEY-SEWER-2026",
+            "buyer": "Village of Buckley",
+            "title": "Sewer / Wastewater Financing Expansion",
+            "recommendation": "INVESTIGATE",
+            "source_url": "https://iroquoiscountyil.gov/wp-content/uploads/2026/02/PUBLICATION_Iroquois_NON_2026GP-1.pdf"
+          },
+          {
+            "id": "EARLY-NORTHBROOK-PUBLIC-SAFETY-2026",
+            "buyer": "Village of Northbrook",
+            "title": "Future Police Station + Fire Headquarters",
+            "recommendation": "WATCH",
+            "source_url": "https://www.northbrook.il.us/m/newsflash/Home/Detail/810"
+          }
+        ]
+      },
+      {
+        "id": "FUNDING_TO_PROJECT",
+        "label": "FUNDING-TO-PROJECT CONVERSION",
+        "meaning": "Visible financing movement can reveal a durable need before an executable project or delivery path is settled.",
+        "tom_play": "Connect the money signal to the physical need, decision owner and next governing-body action.",
+        "matches": [
+          {
+            "id": "EARLY-BUCKLEY-SEWER-2026",
+            "buyer": "Village of Buckley",
+            "title": "Sewer / Wastewater Financing Expansion",
+            "recommendation": "INVESTIGATE",
+            "source_url": "https://iroquoiscountyil.gov/wp-content/uploads/2026/02/PUBLICATION_Iroquois_NON_2026GP-1.pdf"
+          },
+          {
+            "id": "EARLY-NORTHBROOK-PUBLIC-SAFETY-2026",
+            "buyer": "Village of Northbrook",
+            "title": "Future Police Station + Fire Headquarters",
+            "recommendation": "WATCH",
+            "source_url": "https://www.northbrook.il.us/m/newsflash/Home/Detail/810"
+          }
+        ]
+      },
+      {
+        "id": "PROGRAM_PORTFOLIO",
+        "label": "PROGRAM + PORTFOLIO FORMATION",
+        "meaning": "Integrated delivery can support a broader program conversation instead of waiting for isolated repair bids.",
+        "tom_play": "Test whether multiple assets, facilities or deferred needs can become one coherent capital program.",
+        "matches": [
+          {
+            "id": "EARLY-NORTHBROOK-PUBLIC-SAFETY-2026",
+            "buyer": "Village of Northbrook",
+            "title": "Future Police Station + Fire Headquarters",
+            "recommendation": "WATCH",
+            "source_url": "https://www.northbrook.il.us/m/newsflash/Home/Detail/810"
+          }
+        ]
+      },
+      {
+        "id": "PRE_RFP_FORMATION",
+        "label": "PRE-RFP PROJECT FORMATION",
+        "meaning": "Need, planning, funding and scope activity may become visible before formal procurement begins.",
+        "tom_play": "Identify who controls the next decision and whether the delivery path remains genuinely open.",
+        "matches": [
+          {
+            "id": "EARLY-BUCKLEY-SEWER-2026",
+            "buyer": "Village of Buckley",
+            "title": "Sewer / Wastewater Financing Expansion",
+            "recommendation": "INVESTIGATE",
+            "source_url": "https://iroquoiscountyil.gov/wp-content/uploads/2026/02/PUBLICATION_Iroquois_NON_2026GP-1.pdf"
+          },
+          {
+            "id": "EARLY-NORTHBROOK-PUBLIC-SAFETY-2026",
+            "buyer": "Village of Northbrook",
+            "title": "Future Police Station + Fire Headquarters",
+            "recommendation": "WATCH",
+            "source_url": "https://www.northbrook.il.us/m/newsflash/Home/Detail/810"
+          }
+        ]
+      },
+      {
+        "id": "QUALIFICATION_FIRST",
+        "label": "QUALIFICATION-FIRST POSITIONING",
+        "meaning": "The law exposes the proof a design-build team will eventually need, allowing preparation before formal competition.",
+        "tom_play": "Assemble comparable work, personnel, capacity, bonding, insurance and conflict clearance early.",
+        "matches": []
+      },
+      {
+        "id": "SCHOOL_PARALLEL_PATH",
+        "label": "SEPARATE K\u201312 DESIGN-BUILD PATHWAY",
+        "meaning": "Public Act 103-0491 created a parallel but separate framework for Illinois school districts.",
+        "tom_play": "Hunt district facilities and capital records, then apply school-specific authority rather than municipal rules.",
+        "matches": []
+      },
+      {
+        "id": "SEPARATE_AUTHORITY",
+        "label": "SEPARATE AUTHORITY REQUIRED",
+        "meaning": "This market remains strategically important, but municipal SB 1570 authority does not transfer to this owner.",
+        "tom_play": "Use the owner-specific aviation, transit, park, county or other procurement authority.",
+        "matches": [
+          {
+            "id": "EARLY-ELMHURST-PARK-HVAC-2026",
+            "buyer": "Elmhurst Park District",
+            "title": "Future HVAC + Boiler Modernization Program",
+            "recommendation": "WATCH",
+            "source_url": "https://www.epd.org/sites/default/files/pdf/Proposed%202026%20Budget%20Document.pdf"
+          },
+          {
+            "id": "EARLY-OAKPARK-LIBRARY-FACILITIES-2026",
+            "buyer": "Oak Park Public Library",
+            "title": "Strategic Facilities Plan + Geothermal Feasibility",
+            "recommendation": "WATCH",
+            "source_url": "https://www.oppl.org/library-board/board-meeting-materials-minutes/august-20-2026-board-of-library-trustees-finance-committee-meeting-agenda/"
+          },
+          {
+            "id": "EARLY-GLENCARBON-LIBRARY-HVAC-2026",
+            "buyer": "Glen Carbon Centennial Library",
+            "title": "Community Room HVAC / AC Need",
+            "recommendation": "WATCH",
+            "source_url": "https://glencarbonlibrary.org/july-2026-library-board-meeting-minutes/"
+          }
+        ]
+      }
+    ],
+    "decision_effect": "NON-SCORING STRATEGY MAP \u2014 current opportunity evidence remains controlling."
+  },
   "rejected_stories": [],
   "metrics": {
     "early": 5,
@@ -9278,7 +9430,7 @@
       "note": "Federal foundation; use Illinois place-of-performance first unless Tom expands geography."
     }
   ],
-  "pass_label": "Pass 24.3.2 \u2014 Tom Carey Zero-Noise Surface / Tom Release Candidate 4.2.2",
+  "pass_label": "Pass 25.2.1 \u2014 Record-Specific Tom Meaning Audit / Tom Release Candidate 4.3.6",
   "public_evidence": [
     {
       "id": "psi-energy-solutions",
