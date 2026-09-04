@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: psi-pursuit-intelligence
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PSI_HOST
+        value: 0.0.0.0
+      - key: PSI_OPEN_BROWSER
+        value: "0"
+      - key: PSI_ENABLE_QA
+        value: "0"
+      - key: PSI_DEPLOYMENT_PROFILE
+        value: config/deployment_profile.json
+      - key: PSI_RUNTIME_DIR
+        value: /var/data/psi_runtime
+    disk:
+      name: psi-runtime-state
+      mountPath: /var/data
+      sizeGB: 1

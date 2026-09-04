@@ -1,0 +1,102 @@
+==============================================================
+ PSI PURSUIT INTELLIGENCE — PASS 11 QUALIFICATION INTELLIGENCE TEST
+==============================================================
+
+TECHNICAL
+[PASS] Runtime payload builds
+[PASS] At least five verified early signals — 5
+[PASS] All primary records have IDs
+[PASS] All primary records have public source URLs
+[PASS] All primary records have evidence excerpts
+[PASS] No duplicate early-opportunity IDs
+[local] "GET /index.html HTTP/1.1" 200 -
+[PASS] HTTP /index.html — 200
+[local] "GET /data.json HTTP/1.1" 200 -
+[PASS] HTTP /data.json — 200
+[local] "GET /detail.html HTTP/1.1" 200 -
+[PASS] HTTP /detail.html — 200
+
+STRATEGIC ALIGNMENT
+[PASS] Illinois-only profile locked
+[PASS] $100M ceiling locked
+[PASS] Early-signal mission locked
+[PASS] Five-per-week success criterion locked
+[PASS] Design-Build preference locked
+[PASS] Human authority visible
+[PASS] Primary board appears before published watch
+[PASS] Strategic rails expanded for hunter
+
+TOM TESTS
+[PASS] T1 10-second comprehension
+[PASS] T2 30-second decision
+[PASS] T3 Call test
+[PASS] T4 One-screen content budget — 5 primary / 3 secondary
+[PASS] T5 Clutter test — large KPI-card row remains removed
+[PASS] T6 Evidence test
+[PASS] T7 Early-enough test
+[PASS] T8 Competitive-openness test
+[PASS] T9 PSI-specific test
+[PASS] T10 Tom-language test
+[PASS] T11 Five-per-week test
+[PASS] T12 Skeptic test
+[PASS] T13 So-what test
+
+HUMAN INTELLIGENCE DIRECTOR
+[PASS] Five stories maximum on primary board
+[PASS] Secondary procurement intentionally compressed
+[PASS] Deep PSI Brain not required for primary use
+
+PASS 9 — SIGNAL HUNTER
+[PASS] P9-1 Cold discovery
+[PASS] P9-2 Provenance
+[PASS] P9-3 Story assembly
+[PASS] P9-4 False-positive rejection
+[PASS] P9-5 Procurement-stage protection
+[PASS] P9-6 Illinois boundary
+[PASS] P9-7 Owner qualification
+[PASS] P9-8 Competitive signal penalty
+[PASS] P9-9 Human readability
+[PASS] P9-10 Evidence integrity
+
+PASS 10 — REGULATORY BRAIN
+[PASS] R1 Regulatory brain loads — 13
+[PASS] R2 Owner-to-rule mapping
+[PASS] R3 Municipal design-build pathway
+[PASS] R4 County design-build pathway
+[PASS] R5 School GESC pathway
+[PASS] R6 Park design-build pathway
+[PASS] R7 Library guardrail
+[PASS] R8 State design-build time awareness
+[PASS] R9 Regulatory provenance
+[PASS] R10 Triad visible without clutter
+[PASS] R11 School design-build pathway
+[PASS] R12 Higher-ed procurement mapping
+
+PASS 10.1 — TOM MONEY TEST + JUDGMENT LAYER
+[PASS] M1 Tom judgment profile loads
+[PASS] M2 Funding engine loads
+[PASS] M3 Funding states explicit
+[PASS] M4 Money affects call-now
+[PASS] M5 Public/private funding supported
+[PASS] M6 Five-year horizon locked
+[PASS] M7 Deferred-maintenance archetype locked
+[PASS] M8 Demographic-growth archetype locked
+[PASS] M9 Money visible without new dashboard
+[PASS] M10 Human authority preserved
+
+PASS 11 — QUALIFICATION INTELLIGENCE + MATCH PROOF
+[PASS] Q1 Qualification evidence library loads
+[PASS] Q2 Illinois design-build proof recognized
+[PASS] Q3 Illinois architect evidence bounded
+[PASS] Q4 Bonding remains internal
+[PASS] Q5 Insurance remains internal
+[PASS] Q6 Federal registrations remain internal
+[PASS] Q7 UNKNOWN is not treated as failure
+[PASS] Q8 Qualification status is opportunity-specific
+[PASS] Q9 Qualification proof visible without new dashboard
+[PASS] Q10 Capability is not qualification proof
+
+--------------------------------------------------------------
+RESULT: 73/73 checks passed
+PASS 11 QUALIFICATION INTELLIGENCE + MATCH PROOF: GREEN
+Human visual review still required: can Tom distinguish capability fit from qualification proof without adding clutter?

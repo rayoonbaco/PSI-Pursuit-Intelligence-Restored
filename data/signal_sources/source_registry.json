@@ -1,0 +1,265 @@
+{
+  "as_of": "2026-09-03",
+  "pass": "RC3",
+  "note": "Illinois Signal Network. Public-owner planning, board, budget, capital, facilities and utility surfaces. These are source wells, not hand-picked opportunities. Every discovered story must still survive evidence expansion, causal integrity, qualification, funding, regulatory and Tom-judgment gates.",
+  "network_rules": {
+    "illinois_only": true,
+    "max_project_value": 100000000,
+    "planning_horizon_years": 5,
+    "prefer_pre_rfp": true,
+    "source_is_not_evidence_of_opportunity": true,
+    "same_owner_is_not_same_story": true
+  },
+  "sources": [
+    {
+      "id": "OPPL_BOARD",
+      "owner": "Oak Park Public Library",
+      "entity_type": "Library",
+      "location": "Oak Park, IL",
+      "source_type": "Board / finance materials",
+      "source_family": "library_board",
+      "priority": "HIGH",
+      "url": "https://www.oppl.org/library-board/board-meeting-materials-minutes/june-24-2026-board-of-library-trustees-regular-meeting-materials/"
+    },
+    {
+      "id": "GLEN_CARBON_LIBRARY",
+      "owner": "Glen Carbon Centennial Library",
+      "entity_type": "Library",
+      "location": "Glen Carbon, IL",
+      "source_type": "Board meeting minutes",
+      "source_family": "library_board",
+      "priority": "HIGH",
+      "url": "https://glencarbonlibrary.org/july-2026-library-board-meeting-minutes/"
+    },
+    {
+      "id": "CHICAGO_LIBRARY_BOARD",
+      "owner": "Chicago Public Library",
+      "entity_type": "Library",
+      "location": "Chicago, IL",
+      "source_type": "Board meeting minutes",
+      "source_family": "library_board",
+      "priority": "MEDIUM",
+      "url": "https://www.chipublib.org/news/board-of-directors-meeting-minutes-january-27-2026/"
+    },
+    {
+      "id": "LAKE_VILLA_LIBRARY",
+      "owner": "Lake Villa District Library",
+      "entity_type": "Library",
+      "location": "Lindenhurst, IL",
+      "source_type": "Board minutes index",
+      "source_family": "library_board",
+      "priority": "MEDIUM",
+      "url": "https://www.lvdl.org/about/board/meeting-minutes"
+    },
+    {
+      "id": "GODFREY_RECREATION",
+      "owner": "Village of Godfrey",
+      "entity_type": "Municipality",
+      "location": "Godfrey, IL",
+      "source_type": "Recreation Center Committee",
+      "source_family": "municipal_board",
+      "priority": "MEDIUM",
+      "url": "https://godfreyil.org/boards-and-committees/godfrey-recreation-center-committee/"
+    },
+    {
+      "id": "HIGHLAND_PARK_PARKS",
+      "owner": "Park District of Highland Park",
+      "entity_type": "Park District",
+      "location": "Highland Park, IL",
+      "source_type": "Park Board meeting briefs",
+      "source_family": "park_board",
+      "priority": "HIGH",
+      "url": "https://www.pdhp.org/july-2026-monthly-meeting-briefs/"
+    },
+    {
+      "id": "NAPERVILLE_CIP",
+      "owner": "City of Naperville",
+      "entity_type": "Municipality",
+      "location": "Naperville, IL",
+      "source_type": "Annual budget + five-year Capital Improvement Program",
+      "source_family": "municipal_capital",
+      "priority": "HIGH",
+      "url": "https://www.naperville.il.us/government/city-finances/annual-budget-and-financial-report/"
+    },
+    {
+      "id": "NAPERVILLE_WATER",
+      "owner": "City of Naperville",
+      "entity_type": "Water / Wastewater",
+      "location": "Naperville, IL",
+      "source_type": "Water / wastewater asset and capital program",
+      "source_family": "water_wastewater",
+      "priority": "HIGH",
+      "url": "https://www.naperville.il.us/waterrates"
+    },
+    {
+      "id": "EVANSTON_GOALS",
+      "owner": "City of Evanston",
+      "entity_type": "Municipality",
+      "location": "Evanston, IL",
+      "source_type": "City Council goals + capital priorities",
+      "source_family": "municipal_capital",
+      "priority": "HIGH",
+      "url": "https://www.cityofevanston.org/government/city_council/goals.php"
+    },
+    {
+      "id": "WHEATON_CIP",
+      "owner": "City of Wheaton",
+      "entity_type": "Municipality",
+      "location": "Wheaton, IL",
+      "source_type": "Budget + five-year Capital Improvement Plan",
+      "source_family": "municipal_capital",
+      "priority": "HIGH",
+      "url": "https://www.wheaton.il.us/294/Budget-Financial-Reports"
+    },
+    {
+      "id": "NORTHBROOK_CIP",
+      "owner": "Village of Northbrook",
+      "entity_type": "Municipality",
+      "location": "Northbrook, IL",
+      "source_type": "Village Board resource + FY26-FY30 Capital Improvement Plan",
+      "source_family": "municipal_capital",
+      "priority": "HIGH",
+      "url": "https://www.northbrook.il.us/1195/Village-Board-Candidate-Page"
+    },
+    {
+      "id": "DUPAGE_CIP",
+      "owner": "DuPage County",
+      "entity_type": "County",
+      "location": "Wheaton, IL",
+      "source_type": "County Capital Improvement Plan",
+      "source_family": "county_capital",
+      "priority": "HIGH",
+      "url": "https://www.dupagecapitalplan.com/"
+    },
+    {
+      "id": "CHICAGO_PARK_CIP",
+      "owner": "Chicago Park District",
+      "entity_type": "Park District",
+      "location": "Chicago, IL",
+      "source_type": "Five-year Capital Improvement Plan",
+      "source_family": "park_capital",
+      "priority": "HIGH",
+      "url": "https://www.chicagoparkdistrict.com/capital-improvement-plan"
+    },
+    {
+      "id": "OAK_PARK_PARK_DOCS",
+      "owner": "Park District of Oak Park",
+      "entity_type": "Park District",
+      "location": "Oak Park, IL",
+      "source_type": "Board packets + capital plan document center",
+      "source_family": "park_capital",
+      "priority": "HIGH",
+      "url": "https://pdop.org/documents/"
+    },
+    {
+      "id": "SKOKIE_PARK_PLANS",
+      "owner": "Skokie Park District",
+      "entity_type": "Park District",
+      "location": "Skokie, IL",
+      "source_type": "Five-year master + capital plans",
+      "source_family": "park_capital",
+      "priority": "HIGH",
+      "url": "https://www.skokieparks.org/about-spd/plans-survey/"
+    },
+    {
+      "id": "WINNETKA_PARK_BUDGET",
+      "owner": "Winnetka Park District",
+      "entity_type": "Park District",
+      "location": "Winnetka, IL",
+      "source_type": "Board finance memo + long-range capital planning",
+      "source_family": "park_board",
+      "priority": "MEDIUM",
+      "url": "https://winpark.community.diligentoneplatform.com/document/ea17afb0-7c0c-4653-9ef3-9b3c402400e3/"
+    },
+    {
+      "id": "D303_CIP",
+      "owner": "St. Charles Community Unit School District 303",
+      "entity_type": "K-12",
+      "location": "St. Charles, IL",
+      "source_type": "Rolling five-year Capital Improvement Plan",
+      "source_family": "k12_facilities",
+      "priority": "HIGH",
+      "url": "https://district.d303.org/cip"
+    },
+    {
+      "id": "COD_FMP",
+      "owner": "College of DuPage",
+      "entity_type": "Higher Education",
+      "location": "Glen Ellyn, IL",
+      "source_type": "Facilities Master Plan + investment updates",
+      "source_family": "higher_ed_facilities",
+      "priority": "HIGH",
+      "url": "https://www.cod.edu/about/campus-departments/facilities-department/facilities-master-plan/"
+    },
+    {
+      "id": "GLENBARD_WASTEWATER",
+      "owner": "Glenbard Wastewater Authority",
+      "entity_type": "Water / Wastewater",
+      "location": "Glen Ellyn, IL",
+      "source_type": "Budget + capital fund + five-year facility plans",
+      "source_family": "water_wastewater",
+      "priority": "HIGH",
+      "url": "https://www.gbww.org/about-us/budget/"
+    },
+    {
+      "id": "CDA_PROCUREMENT_GUIDE",
+      "owner": "Chicago Department of Aviation",
+      "entity_type": "Aviation",
+      "location": "Chicago, IL",
+      "source_type": "Forward procurement opportunities guide",
+      "source_family": "aviation_capital",
+      "priority": "HIGH",
+      "url": "https://prod-ord21.flychicago.com/SiteCollectionDocuments/POG/POG.pdf"
+    },
+    {
+      "id": "CDA_BUYING_PLAN",
+      "owner": "Chicago Department of Aviation",
+      "entity_type": "Aviation",
+      "location": "Chicago, IL",
+      "source_type": "CDA buying plan",
+      "source_family": "aviation_capital",
+      "priority": "HIGH",
+      "url": "https://www.flychicago.com/SiteCollectionDocuments/Business%2F/ArchivedPDFs/BuyingPlan/CDABuyingPlan.pdf"
+    },
+    {
+      "id": "PACE_PUBLIC_MEETINGS",
+      "owner": "Pace Suburban Bus",
+      "entity_type": "Transit Agency",
+      "location": "Arlington Heights, IL",
+      "source_type": "Board and infrastructure meeting materials",
+      "source_family": "transit_board",
+      "priority": "HIGH",
+      "url": "https://www.pacebus.com/public-meetings"
+    },
+    {
+      "id": "PACE_OPEN_SOLICITATIONS",
+      "owner": "Pace Suburban Bus",
+      "entity_type": "Transit Agency",
+      "location": "Arlington Heights, IL",
+      "source_type": "Open solicitations — late-stage cross-check",
+      "source_family": "transit_procurement",
+      "priority": "MEDIUM",
+      "url": "https://www.pacebus.com/open-solicitations"
+    },
+    {
+      "id": "ISBE_CAPITAL_NEEDS",
+      "owner": "Illinois State Board of Education",
+      "entity_type": "K-12",
+      "location": "Springfield, IL",
+      "source_type": "Statewide school capital needs assessment",
+      "source_family": "k12_facilities",
+      "priority": "HIGH",
+      "url": "https://www.isbe.net/Documents/2024-Capital-Needs-Assessment-Survey-Report.pdf"
+    },
+    {
+      "id": "ISBE_HEALTH_LIFE_SAFETY",
+      "owner": "Illinois State Board of Education",
+      "entity_type": "K-12",
+      "location": "Springfield, IL",
+      "source_type": "School health and life-safety program",
+      "source_family": "k12_facilities",
+      "priority": "HIGH",
+      "url": "https://www.isbe.net/Pages/Health-and-Life-Safety.aspx"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "client": "Performance Services",
+  "primary_user": "Thomas Carey",
+  "validation_users": [
+    "Thomas Carey",
+    "Brian Ondyak"
+  ],
+  "v1_geography": {
+    "state": "Illinois",
+    "allow_federal_if_illinois": true,
+    "exclude_outside_illinois": true
+  },
+  "target_clients": [
+    "Illinois State",
+    "County",
+    "Municipality",
+    "Village",
+    "Park District",
+    "Library District",
+    "K-12",
+    "Higher Education",
+    "Water / Wastewater",
+    "Chicago Department of Aviation",
+    "Pace Suburban Bus",
+    "Federal facility in Illinois"
+  ],
+  "target_project_families": [
+    "Design-build civic facilities",
+    "Village halls",
+    "Police stations",
+    "Fire stations",
+    "Public works facilities and buildings",
+    "Park district facilities",
+    "Library facilities",
+    "Guaranteed energy savings / performance contracting",
+    "K-12 modernization and renovation",
+    "Higher education modernization and renovation",
+    "Water / wastewater modernization",
+    "Airport facilities and infrastructure",
+    "Transit garages, maintenance facilities, charging and support infrastructure",
+    "Building controls and engineering"
+  ],
+  "preferred_delivery": [
+    "Design-Build",
+    "Guaranteed Energy Savings / Performance Contracting"
+  ],
+  "maximum_project_value_usd": 100000000,
+  "core_strategy": "Find a known public-facility need before the procurement plan is defined. Early committee and board records matter more than late RFP discovery because a competitor may already have shaped the procurement by RFP stage.",
+  "preferred_early_sources": [
+    "Committee meeting minutes",
+    "Board meeting minutes",
+    "Council meeting minutes",
+    "Capital improvement plans",
+    "Budgets",
+    "Upcoming bond programs",
+    "Facility assessments",
+    "Agency planning documents"
+  ],
+  "automatic_deal_breakers": [
+    "Unreasonable bonding requirements",
+    "Unreasonable insurance requirements",
+    "Incompatible delivery method"
+  ],
+  "internal_data_status": "Discuss before loading; proprietary restrictions may vary by client.",
+  "internal_data_locations": [
+    "SharePoint",
+    "Network drives",
+    "CRM",
+    "Proposal software",
+    "Spreadsheets",
+    "PDFs",
+    "Individual folders"
+  ],
+  "decision_roles": [
+    "Business Development Manager",
+    "Vice President",
+    "Principal Architect",
+    "Operations Manager"
+  ],
+  "current_discovery_channels": [
+    "Business Development",
+    "Trade partnerships and memberships",
+    "Conferences",
+    "Individual municipal procurement portals",
+    "Trade-association member email alerts"
+  ],
+  "pain_point": "Finding opportunities across parochial and locally political municipal environments.",
+  "desired_output": [
+    "Real Opportunity score",
+    "Pursue / Review / Pass recommendation",
+    "Why it fits",
+    "Required qualifications",
+    "Missing qualifications",
+    "Deadline",
+    "Estimated contract value",
+    "Comparable Performance Services projects and experience",
+    "Risks",
+    "Recommended teaming partners when supported",
+    "Win themes when supported",
+    "Next actions"
+  ],
+  "evidence_preference": "Evidence should remain inspectable, but Tom is not yet sure every conclusion needs citation-first presentation.",
+  "competitor_intelligence": true,
+  "v1_capture_scope": "Recommendations with complementary attributes; proposal drafting is not V1.",
+  "success_definition": "Identify five early opportunities per week before RFP that PSI might otherwise miss and provide a reliable first-pass Go/No-Go decision.",
+  "historical_training_examples": "Not available yet; this effort is new.",
+  "first_screen": "Municipality / County / Entity, Opportunity, and a 1-10 REAL OPPORTUNITY score.",
+  "planning_horizon_years": 5,
+  "priority_owner_direction": {
+    "aviation": "Chicago Department of Aviation / O'Hare / Midway. Use separate owner authority and airport-program rules; do not transfer municipal SB 1570 authority.",
+    "k12": "Illinois school districts. Use the separate school design-build framework and district-specific capital, health/life-safety, board and funding records.",
+    "pace": "Pace Suburban Bus. Use separate transit authority, funding and procurement checks; do not transfer municipal SB 1570 authority."
+  },
+  "live_interview_insights": {
+    "call_now_trigger": "Do they have the money dedicated to execute the project?",
+    "funding_note": "Execution funding can be public or private; Tom cited a current $17M village-hall design-build financed by a for-profit financing firm over 20 years.",
+    "high_value_sources": [
+      "Open Meetings Act discussions and actions",
+      "Committee minutes",
+      "Five-year rolling capital improvement plans",
+      "Capital financing actions"
+    ],
+    "preferred_client_pattern": "Public owners with many facilities and deferred maintenance driving mechanical replacement.",
+    "growth_pattern": "Major capital improvements driven by demographic shifts and growing populations stressing municipal infrastructure.",
+    "design_build_scope": "Architecture, engineering, project management, all trades, and labor can be included in a design-build budget."
+  }
+}

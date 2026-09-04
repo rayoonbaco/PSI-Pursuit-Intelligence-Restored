@@ -1,0 +1,438 @@
+{
+  "as_of": "2026-09-01",
+  "jurisdiction": "Illinois",
+  "purpose": "Decision-support map of procurement pathways relevant to Performance Services. It is not legal advice. Each recommendation must preserve source, effective-date and verification status.",
+  "rules": [
+    {
+      "id": "IL-MUNI-DB",
+      "name": "Municipal Design-Build Authorization Act",
+      "citation": "65 ILCS 5/11-39.2",
+      "owner_types": [
+        "Municipality",
+        "Village",
+        "City"
+      ],
+      "pathways": [
+        "Design-Build"
+      ],
+      "status": "direct_authority",
+      "effective_date": "2024-01-01",
+      "summary": "Illinois municipalities are authorized to use design-build for public projects. Selection uses a two-phase process, with qualifications first and technical/cost proposals second; a licensed design professional must support the process.",
+      "decision_signals": [
+        "design-build",
+        "public facility",
+        "police station",
+        "fire station",
+        "village hall",
+        "public works",
+        "new construction",
+        "renovation"
+      ],
+      "important_requirements": [
+        "Two-phase selection",
+        "Qualifications and similar-project experience",
+        "Financial capability",
+        "Licensed design professional involvement",
+        "BEP/utilization considerations"
+      ],
+      "source_url": "https://www.ilga.gov/legislation/ILCS/details?ActID=802&ActName=Illinois+Municipal+Code.&ChapAct=65+ILCS+5%2F&Chapter=&ChapterID=14&MajorTopic=&Print=True&SeqEnd=184099999&SeqStart=182800000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-COUNTY-DB",
+      "name": "County Design-Build Authorization Act",
+      "citation": "55 ILCS 5/5-45001 et seq.",
+      "owner_types": [
+        "County"
+      ],
+      "pathways": [
+        "Design-Build"
+      ],
+      "status": "direct_authority",
+      "effective_date": "2023-01-01",
+      "summary": "Illinois counties may use design-build for public projects. County design-build planning includes advance notice, scope/performance criteria and licensed design-professional involvement.",
+      "decision_signals": [
+        "design-build",
+        "county facility",
+        "public safety",
+        "public works",
+        "renovation",
+        "new construction"
+      ],
+      "important_requirements": [
+        "Advance notice",
+        "Scope and performance criteria",
+        "Licensed design professional",
+        "Qualifications-based selection elements"
+      ],
+      "source_url": "https://www.ilga.gov/legislation/ILCS/details?ActID=750&ActName=Counties+Code.&ChapAct=55+ILCS+5%2F&Chapter=&ChapterID=12&MajorTopic=&Print=True&SeqEnd=129599999&SeqStart=128300000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-SCHOOL-DB",
+      "name": "School Design-Build Authorization Law",
+      "citation": "105 ILCS 5/Art. 15A",
+      "owner_types": [
+        "K-12",
+        "School District"
+      ],
+      "pathways": [
+        "Design-Build"
+      ],
+      "status": "direct_authority",
+      "effective_date": "2024-01-01",
+      "summary": "Illinois school districts may use design-build. The law requires advance notice, project-specific RFPs, scope/performance criteria and licensed design-professional involvement.",
+      "decision_signals": [
+        "design-build",
+        "school",
+        "district",
+        "facility",
+        "renovation",
+        "addition",
+        "new construction"
+      ],
+      "important_requirements": [
+        "14-day notice before RFP",
+        "Scope and performance criteria",
+        "Two-phase evaluation",
+        "Licensed design professional",
+        "Cost weighting limits"
+      ],
+      "source_url": "https://www.ilga.gov/legislation/ILCS/details?ActID=1005&ActName=School+Code.&ChapAct=105+ILCS+5%2F&Chapter=&ChapterID=17&MajorTopic=&Print=True&SeqEnd=134100000&SeqStart=132800000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-PARK-DB",
+      "name": "Park District Design-Build Authority",
+      "citation": "70 ILCS 1205/8-50 et seq.",
+      "owner_types": [
+        "Park District"
+      ],
+      "pathways": [
+        "Design-Build"
+      ],
+      "status": "direct_authority",
+      "summary": "Illinois park districts have a statutory design-build framework. Scope and performance criteria are developed with a licensed design professional or landscape architect as appropriate.",
+      "decision_signals": [
+        "design-build",
+        "park district",
+        "recreation center",
+        "facility",
+        "renovation",
+        "new construction"
+      ],
+      "important_requirements": [
+        "Scope and performance criteria",
+        "Licensed design professional or landscape architect",
+        "RFP process"
+      ],
+      "source_url": "https://ilga.gov/legislation/ILCS/details?ActID=892&ActName=Park+District+Code.&ChapAct=70+ILCS+1205%2F&Chapter=SPECIAL+DISTRICTS&ChapterID=15&MajorTopic=GOVERNMENT&SeqEnd=14200000&SeqStart=10200000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-SCHOOL-GESC",
+      "name": "School Guaranteed Energy Savings Contracts",
+      "citation": "105 ILCS 5/Art. 19b",
+      "owner_types": [
+        "K-12",
+        "School District"
+      ],
+      "pathways": [
+        "Guaranteed Energy Savings",
+        "Performance Contracting"
+      ],
+      "status": "direct_authority",
+      "summary": "Illinois school districts may procure guaranteed energy savings contracts covering audit/analysis, ECM recommendations, implementation, monitoring and guaranteed savings. The statute includes proposal evaluation, public award procedures and bonding requirements.",
+      "decision_signals": [
+        "energy",
+        "hvac",
+        "controls",
+        "lighting",
+        "operating cost",
+        "deferred maintenance",
+        "guaranteed savings",
+        "performance contract"
+      ],
+      "important_requirements": [
+        "RFP and proposal evaluation",
+        "Qualified provider",
+        "Savings guarantee",
+        "Bond",
+        "20-year savings/cost framework",
+        "Public award notice"
+      ],
+      "source_url": "https://www.ilga.gov/legislation/ILCS/details?ActID=1005&ActName=School+Code.&ChapAct=105+ILCS+5%2F&Chapter=SCHOOLS&ChapterID=17&MajorTopic=EDUCATION&Print=True&SeqEnd=150300000&SeqStart=148500000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-STATE-ENERGY",
+      "name": "State Energy Conservation / Savings Contracts",
+      "citation": "30 ILCS 500/25-45",
+      "owner_types": [
+        "Illinois State",
+        "State",
+        "State Agency"
+      ],
+      "pathways": [
+        "Guaranteed Energy Savings",
+        "Energy Savings Contract"
+      ],
+      "status": "direct_authority",
+      "summary": "Illinois State purchasing officers may enter energy conservation program contracts and energy savings contracts or leases designed to reduce energy consumption or operating costs, including alternative financing or lease-to-purchase options.",
+      "decision_signals": [
+        "energy savings",
+        "energy conservation",
+        "hvac",
+        "controls",
+        "operating cost",
+        "lease purchase"
+      ],
+      "important_requirements": [
+        "State procurement procedures",
+        "Documented savings framework",
+        "Opportunity-specific qualifications"
+      ],
+      "source_url": "https://www.ilga.gov/legislation/ILCS/details?ActID=532&ActName=Illinois+Procurement+Code.&ChapAct=30+ILCS+500%2F&Chapter=&ChapterID=7&MajorTopic=&SeqEnd=13200000&SeqStart=11300000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-STATE-DB",
+      "name": "State Design-Build Procurement Act",
+      "citation": "30 ILCS 537",
+      "owner_types": [
+        "Illinois State",
+        "State",
+        "State Agency"
+      ],
+      "pathways": [
+        "Design-Build"
+      ],
+      "status": "temporal_authority",
+      "summary": "Illinois State construction agencies may use design-build when a written best-interest determination is made and services are procured on demonstrated competence and qualifications with competitive selection. The current Act is scheduled for repeal January 1, 2027, so recommendations must be date-aware.",
+      "decision_signals": [
+        "design-build",
+        "state construction",
+        "capital development",
+        "public project"
+      ],
+      "important_requirements": [
+        "Best-interest determination",
+        "Published procedures",
+        "Qualifications/competitive selection",
+        "Check statutory status before pursuit"
+      ],
+      "sunset_date": "2027-01-01",
+      "source_url": "https://ilga.gov/legislation/ilcs/fulltext?DocName=003005370K5",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-LOCAL-QBS",
+      "name": "Local Government Professional Services Selection Act",
+      "citation": "50 ILCS 510",
+      "owner_types": [
+        "Municipality",
+        "Village",
+        "City",
+        "County",
+        "Park District",
+        "Library",
+        "K-12",
+        "School District",
+        "Water / Wastewater"
+      ],
+      "pathways": [
+        "Architectural Services",
+        "Engineering Services",
+        "Land Surveying",
+        "Planning / Study"
+      ],
+      "status": "cross_cutting",
+      "summary": "Illinois political subdivisions generally procure architectural, engineering and land-surveying services based on demonstrated competence and qualifications at fair and reasonable compensation.",
+      "decision_signals": [
+        "architect",
+        "engineer",
+        "engineering",
+        "facility study",
+        "master plan",
+        "planning",
+        "survey"
+      ],
+      "important_requirements": [
+        "Qualifications and competence",
+        "Fair and reasonable compensation",
+        "Federal requirements may alter procedure when federal aid applies"
+      ],
+      "source_url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=726&ChapterID=11&Print=True",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-PUBLIC-BOND",
+      "name": "Public Construction Bond Act",
+      "citation": "30 ILCS 550/1",
+      "owner_types": [
+        "Municipality",
+        "Village",
+        "City",
+        "County",
+        "Park District",
+        "Library",
+        "K-12",
+        "School District",
+        "Water / Wastewater",
+        "Illinois State",
+        "State",
+        "State Agency"
+      ],
+      "pathways": [
+        "Public Works"
+      ],
+      "status": "cross_cutting",
+      "summary": "For Illinois public works, bond requirements are threshold- and date-sensitive. Through 2028 the statutory threshold is generally over $150,000, with local governments able to require bonds below that by ordinance or resolution; a lower threshold is scheduled for 2029.",
+      "decision_signals": [
+        "construction",
+        "public works",
+        "renovation",
+        "replacement",
+        "building",
+        "facility"
+      ],
+      "important_requirements": [
+        "Verify project-specific bond amount",
+        "Verify owner ordinance/resolution",
+        "Date-aware threshold"
+      ],
+      "source_url": "https://ilga.gov/documents/legislation/ilcs/documents/003005500K1.htm",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-CDB-PREQ",
+      "name": "Capital Development Board Registration / Prequalification",
+      "citation": "CDB Vendor Registration and Prequalification",
+      "owner_types": [
+        "Illinois State",
+        "State",
+        "State Agency"
+      ],
+      "pathways": [
+        "CDB Construction",
+        "CDB A/E",
+        "CDB Design-Build"
+      ],
+      "status": "official_procedure",
+      "summary": "CDB requires applicable vendor prequalification before bidding or selection. Registration and prequalification are distinct, and design-build teams may need designers and major trade contractors prequalified before Phase 1 deadlines.",
+      "decision_signals": [
+        "capital development board",
+        "cdb",
+        "state facility",
+        "design-build",
+        "architect engineer",
+        "construction manager"
+      ],
+      "important_requirements": [
+        "Correct prequalification category",
+        "Illinois Procurement Gateway registration",
+        "Lead time can be substantial",
+        "Design-build team member prequalification"
+      ],
+      "source_url": "https://cdb.illinois.gov/business/prequalification",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-LIBRARY-BID",
+      "name": "Public Library District Construction Bidding",
+      "citation": "75 ILCS 16/40-45",
+      "owner_types": [
+        "Library"
+      ],
+      "pathways": [
+        "Construction",
+        "Renovation",
+        "Equipment"
+      ],
+      "status": "direct_rule",
+      "summary": "Public library districts generally advertise and award construction, remodeling, repair, improvement, addition and equipment contracts over $25,000 to the lowest responsible bidder, while certain professional services are not adapted to competitive bidding. Direct design-build authority should not be assumed from this rule alone.",
+      "decision_signals": [
+        "library",
+        "construction",
+        "remodel",
+        "repair",
+        "addition",
+        "equipment",
+        "facility"
+      ],
+      "important_requirements": [
+        "Competitive bidding threshold",
+        "Lowest responsible bidder framework",
+        "Professional-service exception",
+        "Verify delivery authority before recommending design-build"
+      ],
+      "source_url": "https://www.ilga.gov/legislation/ILCS/details?ActID=993&ActName=Public+Library+District+Act+of+1991.&ChapAct=75+ILCS+16%2F&Chapter=&ChapterID=16&MajorTopic=&Print=True&SeqEnd=13600000&SeqStart=12400000",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-STATE-QBS",
+      "name": "State A/E Qualifications-Based Selection",
+      "citation": "30 ILCS 535",
+      "owner_types": [
+        "Illinois State",
+        "State",
+        "State Agency"
+      ],
+      "pathways": [
+        "Architectural Services",
+        "Engineering Services",
+        "Land Surveying"
+      ],
+      "status": "cross_cutting",
+      "summary": "Illinois State agencies publicly announce A/E/land-surveying needs and procure these services based on demonstrated competence and qualifications, then negotiate fair and reasonable prices.",
+      "decision_signals": [
+        "architect",
+        "engineer",
+        "engineering",
+        "planning",
+        "design services",
+        "facility study"
+      ],
+      "important_requirements": [
+        "Demonstrated competence and qualifications",
+        "Past record and experience",
+        "Performance data",
+        "Time requirements",
+        "Selection committee"
+      ],
+      "source_url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=538&ChapterID=7",
+      "last_checked": "2026-09-01"
+    },
+    {
+      "id": "IL-HIGHERED-PROF",
+      "name": "Illinois Higher Education Professional / A/E Procurement",
+      "citation": "44 Ill. Adm. Code 4.2035 + 30 ILCS 535",
+      "owner_types": [
+        "Higher Education"
+      ],
+      "pathways": [
+        "Architectural Services",
+        "Engineering Services",
+        "Professional Services"
+      ],
+      "status": "official_procedure",
+      "summary": "Illinois public higher-education procurement rules separate professional/artistic services from A/E/land-surveying services; A/E/land-surveying follows the State QBS Act, while other professional services use the applicable competitive-selection rules.",
+      "decision_signals": [
+        "university",
+        "college",
+        "higher education",
+        "architect",
+        "engineer",
+        "professional services",
+        "facility"
+      ],
+      "important_requirements": [
+        "A/E follows 30 ILCS 535",
+        "Professional-service thresholds and notices are procedure-specific",
+        "Check Higher Education CPO bulletin and institution rules"
+      ],
+      "source_url": "https://ilga.gov/commission/jcar/admincode/044/044000040E20350R.html",
+      "last_checked": "2026-09-01"
+    }
+  ]
+}

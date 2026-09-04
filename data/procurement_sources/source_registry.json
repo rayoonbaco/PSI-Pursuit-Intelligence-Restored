@@ -1,0 +1,193 @@
+[
+  {
+    "id": "bidbuy",
+    "name": "Illinois BidBuy",
+    "level": "Illinois State",
+    "horizon": [
+      "LIVE",
+      "HISTORICAL"
+    ],
+    "types": [
+      "RFP",
+      "IFB",
+      "RFQ/QBS",
+      "General Notice"
+    ],
+    "status": "public_searchable",
+    "priority": "high",
+    "fields": [
+      "NIGP",
+      "buyer",
+      "agency",
+      "deadline",
+      "BEP/VBP goals",
+      "attachments",
+      "amendments"
+    ],
+    "note": "General Services procurement bulletin; vendor notifications can use NIGP codes."
+  },
+  {
+    "id": "cdb",
+    "name": "Illinois Capital Development Board",
+    "level": "Illinois State",
+    "horizon": [
+      "LIVE",
+      "UPCOMING",
+      "HISTORICAL"
+    ],
+    "types": [
+      "Construction",
+      "A/E",
+      "QBS",
+      "Design-Build",
+      "CM"
+    ],
+    "status": "public_searchable",
+    "priority": "high",
+    "fields": [
+      "project",
+      "city",
+      "county",
+      "trade",
+      "estimate",
+      "bid date",
+      "prequalification"
+    ],
+    "note": "Critical for capital construction and professional services."
+  },
+  {
+    "id": "highered",
+    "name": "Illinois Higher Education Procurement Bulletin",
+    "level": "Illinois State / Higher Ed",
+    "horizon": [
+      "LIVE",
+      "HISTORICAL"
+    ],
+    "types": [
+      "RFP",
+      "IFB",
+      "Professional Services"
+    ],
+    "status": "registry_required_for_response",
+    "priority": "high",
+    "fields": [
+      "institution",
+      "scope",
+      "deadline",
+      "attachments",
+      "award"
+    ],
+    "note": "Separate higher-ed procurement lane."
+  },
+  {
+    "id": "idot",
+    "name": "IDOT Procurement Bulletins",
+    "level": "Illinois State / Local",
+    "horizon": [
+      "LIVE",
+      "HISTORICAL"
+    ],
+    "types": [
+      "Construction",
+      "Professional Transportation",
+      "Local Public Agency"
+    ],
+    "status": "public_searchable",
+    "priority": "medium",
+    "fields": [
+      "project",
+      "location",
+      "prequalification",
+      "letting"
+    ],
+    "note": "Filter aggressively; many roadway-only scopes are likely non-fit."
+  },
+  {
+    "id": "chicago",
+    "name": "City of Chicago Solicitation Search",
+    "level": "Illinois Municipal",
+    "horizon": [
+      "LIVE",
+      "HISTORICAL"
+    ],
+    "types": [
+      "BID",
+      "RFP",
+      "RFQ",
+      "Construction",
+      "Professional Services"
+    ],
+    "status": "public_searchable_live_adapter",
+    "priority": "highest",
+    "fields": [
+      "agency",
+      "procurement type",
+      "specification number",
+      "contract name",
+      "status",
+      "category",
+      "response due date"
+    ],
+    "note": "Official City of Chicago active-solicitation surface; first concrete municipal adapter in the local-source registry."
+  },
+  {
+    "id": "local",
+    "name": "Illinois Municipal / County / District Source Registry",
+    "level": "Illinois Local",
+    "horizon": [
+      "LIVE",
+      "UPCOMING",
+      "EARLY SIGNAL",
+      "HISTORICAL"
+    ],
+    "types": [
+      "RFP",
+      "RFQ",
+      "IFB",
+      "Capital Plan",
+      "Board Agenda",
+      "Budget",
+      "Facility Study"
+    ],
+    "status": "fragmented_registry",
+    "priority": "highest",
+    "fields": [
+      "entity",
+      "portal",
+      "scope",
+      "meeting date",
+      "capital plan",
+      "budget",
+      "deadline"
+    ],
+    "note": "No single universal portal; source registry is a product differentiator."
+  },
+  {
+    "id": "sam",
+    "name": "SAM.gov Contract Opportunities",
+    "level": "Federal",
+    "horizon": [
+      "LIVE",
+      "UPCOMING",
+      "HISTORICAL"
+    ],
+    "types": [
+      "Solicitation",
+      "Pre-solicitation",
+      "Award Notice",
+      "Sole Source"
+    ],
+    "status": "public_searchable_api",
+    "priority": "high",
+    "fields": [
+      "agency",
+      "NAICS",
+      "place of performance",
+      "set-aside",
+      "deadline",
+      "attachments",
+      "notice type"
+    ],
+    "note": "Federal foundation; use Illinois place-of-performance first unless Tom expands geography."
+  }
+]

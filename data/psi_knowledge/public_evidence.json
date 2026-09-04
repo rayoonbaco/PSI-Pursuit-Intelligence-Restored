@@ -1,0 +1,195 @@
+[
+  {
+    "id": "psi-energy-solutions",
+    "kind": "service",
+    "title": "Energy Savings Solutions",
+    "capabilities": [
+      "Guaranteed Energy Savings / ESPC",
+      "Building Automation & Controls",
+      "Water / Wastewater Infrastructure",
+      "Renewables & Sustainability",
+      "Performance Assurance",
+      "Funding & Procurement Enablement"
+    ],
+    "summary": "PSI publicly describes performance contracting, guaranteed savings, HVAC and controls upgrades, AMI/smart meters, SCADA, solar, M&V, incentives and public-sector RFQ/cooperative procurement pathways.",
+    "url": "https://www.performanceservices.com/energy-savings-solutions/",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-controls",
+    "kind": "service",
+    "title": "Building Automation Controls",
+    "capabilities": [
+      "Building Automation & Controls",
+      "Performance Assurance"
+    ],
+    "summary": "PSI publicly describes BAS strategy, system integration, continuous monitoring, automated alerts, optimization and operational support.",
+    "url": "https://www.performanceservices.com/building-automation-controls",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-facility-studies",
+    "kind": "service",
+    "title": "Facility Studies",
+    "capabilities": [
+      "Facility Studies",
+      "Master Planning",
+      "Integrated Design + Engineering + Construction"
+    ],
+    "summary": "PSI publicly describes facility-condition assessments, lifecycle/risk analysis, capital prioritization, reporting and planning guidance for public owners.",
+    "url": "https://www.performanceservices.com/facility-studies/",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-master-planning",
+    "kind": "service",
+    "title": "Master Planning",
+    "capabilities": [
+      "Master Planning",
+      "Facility Studies",
+      "Educational Planning & Programming",
+      "Integrated Design + Engineering + Construction"
+    ],
+    "summary": "PSI publicly describes 5-20+ year roadmaps, facility/site assessment, renovation-versus-expansion analysis, phasing and alignment with funding realities.",
+    "url": "https://www.performanceservices.com/master-planning/",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-illinois",
+    "kind": "market",
+    "title": "Performance Services Illinois",
+    "capabilities": [
+      "Integrated Design + Engineering + Construction",
+      "Guaranteed Energy Savings / ESPC",
+      "Facility Studies",
+      "Master Planning",
+      "Building Automation & Controls",
+      "Funding & Procurement Enablement"
+    ],
+    "summary": "PSI publicly positions an Illinois team serving schools, universities, cities, towns and counties with facilities, energy, infrastructure, financing/incentive and integrated-delivery capabilities.",
+    "url": "https://www.performanceservices.com/illinois/",
+    "status": "verified_public"
+  },
+  {
+    "id": "project-clinton",
+    "kind": "project",
+    "title": "Clinton CUSD 15 \u2014 Illinois Design-Build",
+    "capabilities": [
+      "Integrated Design + Engineering + Construction",
+      "Educational Planning & Programming"
+    ],
+    "markets": [
+      "K-12"
+    ],
+    "geography": "Illinois",
+    "summary": "PSI states Clinton CUSD 15 selected it after a competitive RFQ/P for Illinois' first public K-12 design-build project.",
+    "url": "https://www.performanceservices.com/project/clinton-cusd-15/",
+    "status": "verified_public"
+  },
+  {
+    "id": "project-roselle",
+    "kind": "project",
+    "title": "Roselle School District 12 \u2014 Energy, HVAC & Controls",
+    "capabilities": [
+      "Guaranteed Energy Savings / ESPC",
+      "Building Automation & Controls",
+      "Integrated Design + Engineering + Construction",
+      "Performance Assurance"
+    ],
+    "markets": [
+      "K-12"
+    ],
+    "geography": "Illinois",
+    "summary": "Illinois school project involving mechanical and energy renovations, rooftop equipment, boilers, lighting and a new non-proprietary building automation system.",
+    "url": "https://www.performanceservices.com/project/roselle-school-district/",
+    "status": "verified_public"
+  },
+  {
+    "id": "project-cusd300",
+    "kind": "project",
+    "title": "CUSD 300 \u2014 Guaranteed Energy Savings, HVAC & Controls",
+    "capabilities": [
+      "Guaranteed Energy Savings / ESPC",
+      "Building Automation & Controls",
+      "Performance Assurance"
+    ],
+    "markets": [
+      "K-12"
+    ],
+    "geography": "Illinois",
+    "summary": "Illinois energy-savings work included boiler/chiller improvements, rooftop-unit replacements and controls upgrades with scheduling, trending, alarms and graphical interfaces.",
+    "url": "https://www.performanceservices.com/project/cusd-300-carpentersville-il/",
+    "status": "verified_public"
+  },
+  {
+    "id": "project-dayton-ami",
+    "kind": "project",
+    "title": "City of Dayton \u2014 AMI & Municipal Infrastructure",
+    "capabilities": [
+      "Water / Wastewater Infrastructure",
+      "Guaranteed Energy Savings / ESPC",
+      "Building Automation & Controls",
+      "Integrated Design + Engineering + Construction"
+    ],
+    "markets": [
+      "Municipal"
+    ],
+    "geography": "United States",
+    "summary": "Municipal performance-contract project included 2,800 smart water meters and AMI, plus building HVAC, automation and other infrastructure improvements.",
+    "url": "https://www.performanceservices.com/project/city-of-dayton/",
+    "status": "verified_public"
+  },
+  {
+    "id": "project-silsbee-ami",
+    "kind": "project",
+    "title": "City of Silsbee \u2014 Smart Water Meter AMI",
+    "capabilities": [
+      "Water / Wastewater Infrastructure",
+      "Guaranteed Energy Savings / ESPC"
+    ],
+    "markets": [
+      "Municipal"
+    ],
+    "geography": "United States",
+    "summary": "Municipal GESC project modernized water-meter infrastructure with 3,400 smart meters and a secure AMI network.",
+    "url": "https://www.performanceservices.com/project/city-of-silsbee/",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-design-construction",
+    "kind": "service",
+    "title": "Design & Construction",
+    "capabilities": [
+      "Integrated Design + Engineering + Construction"
+    ],
+    "summary": "PSI publicly describes a single accountable team providing planning, architecture, engineering and construction for public-facility additions, renovations and new construction, including city halls and public safety buildings.",
+    "url": "https://www.performanceservices.com/design-construction/",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-performance-assurance",
+    "kind": "service",
+    "title": "Performance Assurance",
+    "capabilities": [
+      "Performance Assurance",
+      "Guaranteed Energy Savings / ESPC",
+      "Building Automation & Controls"
+    ],
+    "summary": "PSI publicly describes ongoing validation, monitoring, performance-guarantee support, operational reviews and issue resolution across GESC, design-build and infrastructure-modernization projects.",
+    "url": "https://www.performanceservices.com/performance-assurance/",
+    "status": "verified_public"
+  },
+  {
+    "id": "psi-master-planning-current",
+    "kind": "service",
+    "title": "Master Planning",
+    "capabilities": [
+      "Master Planning",
+      "Facility Studies",
+      "Funding & Procurement Enablement"
+    ],
+    "summary": "PSI publicly describes owner-focused master planning that evaluates facilities, sites, infrastructure, future needs, phasing and funding realities over a 5\u201320+ year horizon.",
+    "url": "https://www.performanceservices.com/master-planning/",
+    "status": "verified_public"
+  }
+]

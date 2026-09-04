@@ -1,0 +1,229 @@
+[
+  {
+    "id": "integrated-delivery",
+    "name": "Integrated Design + Engineering + Construction",
+    "family": "Design & Construction",
+    "subcapabilities": [
+      "architecture",
+      "engineering",
+      "construction management",
+      "design-build",
+      "renovation",
+      "new construction",
+      "additions",
+      "adaptive reuse",
+      "occupied-facility phasing",
+      "open-book pricing"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services public service positioning"
+  },
+  {
+    "id": "gesc-espc",
+    "name": "Guaranteed Energy Savings / ESPC",
+    "family": "Energy Savings Solutions",
+    "subcapabilities": [
+      "investment-grade audit",
+      "ECM development",
+      "savings guarantee",
+      "measurement & verification",
+      "financing support",
+      "utility incentives"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State",
+      "Federal"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Energy Savings Solutions"
+  },
+  {
+    "id": "controls",
+    "name": "Building Automation & Controls",
+    "family": "Building Automation Controls",
+    "subcapabilities": [
+      "BAS integration",
+      "vendor-independent controls",
+      "centralized interfaces",
+      "energy management",
+      "alerts",
+      "four-season optimization",
+      "ongoing monitoring"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State",
+      "Federal"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Building Automation Controls"
+  },
+  {
+    "id": "facility-studies",
+    "name": "Facility Studies",
+    "family": "Facility Studies",
+    "subcapabilities": [
+      "condition assessment",
+      "energy assessment",
+      "lifecycle analysis",
+      "risk identification",
+      "capital prioritization",
+      "budget roadmap"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Facility Studies"
+  },
+  {
+    "id": "master-planning",
+    "name": "Master Planning",
+    "family": "Master Planning",
+    "subcapabilities": [
+      "5-20+ year roadmap",
+      "growth forecasting",
+      "renovate-expand-replace analysis",
+      "site planning",
+      "phasing",
+      "capital sequencing",
+      "funding alignment"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Master Planning"
+  },
+  {
+    "id": "education-planning",
+    "name": "Educational Planning & Programming",
+    "family": "Educational Planning",
+    "subcapabilities": [
+      "enrollment/capacity",
+      "curriculum needs",
+      "special education",
+      "technology",
+      "safety/accessibility",
+      "traffic flow",
+      "stakeholder engagement",
+      "board presentations"
+    ],
+    "markets": [
+      "K-12"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Educational Planning"
+  },
+  {
+    "id": "water",
+    "name": "Water / Wastewater Infrastructure",
+    "family": "Water Infrastructure Solutions",
+    "subcapabilities": [
+      "AMI",
+      "smart meters",
+      "meter replacement",
+      "distribution",
+      "treatment",
+      "pumping",
+      "non-revenue water",
+      "SCADA",
+      "I/I reduction",
+      "aeration optimization"
+    ],
+    "markets": [
+      "Municipal",
+      "State"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Water Infrastructure Solutions"
+  },
+  {
+    "id": "renewables",
+    "name": "Renewables & Sustainability",
+    "family": "Energy Savings Solutions",
+    "subcapabilities": [
+      "solar PV",
+      "solar thermal",
+      "geothermal integration",
+      "heat recovery",
+      "energy dashboards",
+      "benchmarking",
+      "ENERGY STAR support",
+      "LEED support"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State",
+      "Federal"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services public solutions and sustainability materials"
+  },
+  {
+    "id": "performance-assurance",
+    "name": "Performance Assurance",
+    "family": "Performance Assurance",
+    "subcapabilities": [
+      "commissioning",
+      "validation",
+      "M&V",
+      "guarantee support",
+      "ongoing monitoring",
+      "issue resolution",
+      "operational reviews"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State",
+      "Federal"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services Performance Assurance"
+  },
+  {
+    "id": "funding",
+    "name": "Funding & Procurement Enablement",
+    "family": "Commercial Enablement",
+    "subcapabilities": [
+      "RFQ/P support",
+      "cooperative purchasing",
+      "low-interest financing",
+      "utility incentives",
+      "rebates",
+      "SRECs",
+      "grant research",
+      "bonds",
+      "leases"
+    ],
+    "markets": [
+      "K-12",
+      "Higher Education",
+      "Municipal",
+      "State"
+    ],
+    "confidence": "verified_public",
+    "evidence": "Performance Services public energy/funding materials"
+  }
+]

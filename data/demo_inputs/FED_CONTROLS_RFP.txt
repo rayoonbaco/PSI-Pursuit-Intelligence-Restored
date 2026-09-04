@@ -1,0 +1,12 @@
+DOCUMENT TYPE: RFP
+BUYER: U.S. civilian agency - Illinois facility (synthetic)
+LEVEL: Federal
+MARKET: Federal
+LOCATION: Illinois
+DEADLINE: September 29, 2026
+ESTIMATED VALUE: $2M-$5M
+TITLE: Federal Facility HVAC Controls Upgrade
+
+The agency is seeking a contractor to modernize HVAC controls and building automation systems at an occupied federal facility in Illinois. Work includes BAS replacement, integration of connected controls, commissioning, energy optimization, operator training, and continuous monitoring recommendations.
+
+Requirements include documented federal past performance, cybersecurity compliance for connected controls, a commissioning plan, professional engineering support, bonding capacity, and applicable federal registrations. The agency has identified obsolete controls and a facility energy reduction target.

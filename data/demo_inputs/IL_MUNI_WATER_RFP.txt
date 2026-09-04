@@ -1,0 +1,12 @@
+DOCUMENT TYPE: RFP
+BUYER: City of Fox River Bend (synthetic)
+LEVEL: Illinois Municipal
+MARKET: Municipal
+LOCATION: Chicago collar counties
+DEADLINE: October 2, 2026
+ESTIMATED VALUE: $4M-$9M
+TITLE: Municipal Water Meter and AMI Modernization
+
+The City seeks a partner to replace aging water meters and deploy an advanced metering infrastructure system. Scope includes meter replacement, AMI network design, installation, integration, resident communications, phased implementation, data validation, and operational training. The capital improvement plan identifies non-revenue water as a priority and notes significant meter age across the system.
+
+Respondents must document comparable public-owner AMI deployment experience, implementation methodology, safety planning, project management capability, and financial capacity. A minority participation goal may apply and must be verified in the final procurement package.

@@ -1,0 +1,83 @@
+{
+  "pass": "10.1",
+  "mission": "Find the public need early, prove PSI fit and Illinois pathway, then apply Tom's execution-money test before recommending a move.",
+  "rails": [
+    "Illinois only",
+    "Early need outranks published RFP",
+    "Target the public owner types Tom named",
+    "Target opportunities under $100M",
+    "Design-Build and performance contracting are strategic advantages",
+    "A need is more valuable while procurement remains influenceable",
+    "Embedded competitors reduce opportunity score",
+    "Five credible early opportunities per week is the V1 success test",
+    "Human Go/No-Go remains authoritative",
+    "Automated hunting must preserve source URL and excerpt",
+    "Related records about one owner/need should assemble into one developing story",
+    "Published or awarded work cannot masquerade as an early signal",
+    "Every recommendation must reconcile PSI capability, Illinois procurement/regulatory pathway, and opportunity timing",
+    "Direct procurement authority must be sourced; never infer design-build or performance-contracting authority",
+    "Regulatory rules must carry source URL and last-checked date",
+    "Time-sensitive statutes must surface a warning before sunset/effective-date changes",
+    "Regulatory analysis is decision support, not legal advice",
+    "Tom's call-now differentiator is credible execution money",
+    "Funding may be public, public-authority, grant/loan, bond, lease, or private third-party capital",
+    "A real need without credible execution money normally remains Watch/Investigate rather than Move Early",
+    "Search planning horizons out to five years where public capital plans support it",
+    "Multi-facility deferred maintenance is a preferred upstream pattern",
+    "Demographic growth and capacity pressure are valid leading indicators of major capital need"
+  ],
+  "human_intelligence_director": {
+    "rule": "Tom gets five stories. The AI can read five million documents.",
+    "primary_screen_columns": [
+      "Public owner",
+      "What's developing",
+      "Why now",
+      "Real opportunity",
+      "Move"
+    ],
+    "max_primary_opportunities": 5,
+    "max_secondary_procurements": 3,
+    "primary_screen_should_not_require": [
+      "PSI Brain",
+      "scoring architecture",
+      "AI explanation",
+      "full evidence chain"
+    ]
+  },
+  "pass9_tests": [
+    "Cold discovery",
+    "Provenance",
+    "Story assembly",
+    "False-positive rejection",
+    "Procurement-stage protection",
+    "Illinois boundary",
+    "Owner qualification",
+    "Competitive signal penalty",
+    "Human readability",
+    "Evidence integrity"
+  ],
+  "pass10_tests": [
+    "Regulatory brain loads",
+    "Owner-to-rule mapping",
+    "Municipal design-build pathway",
+    "County design-build pathway",
+    "School design-build pathway",
+    "School GESC pathway",
+    "Park district design-build pathway",
+    "Library guardrail",
+    "Bond rule date awareness",
+    "Regulatory provenance"
+  ],
+  "pass10_1_tests": [
+    "Tom judgment profile loads",
+    "Funding engine loads",
+    "Funding states are explicit",
+    "Money affects Move Early",
+    "Public/private funding supported",
+    "Five-year horizon locked",
+    "Deferred-maintenance archetype locked",
+    "Demographic-growth archetype locked",
+    "Money visible without new dashboard",
+    "Human authority preserved"
+  ]
+}

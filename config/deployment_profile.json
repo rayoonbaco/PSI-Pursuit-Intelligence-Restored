@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "profile_id": "performance-services-illinois",
+  "product": {
+    "name": "Pursuit Intelligence",
+    "mission": "Find the public need before procurement defines the game.",
+    "mode_label": "Calibrated opportunity intelligence"
+  },
+  "company": {
+    "display_name": "Performance Services",
+    "short_name": "PSI",
+    "knowledge_root": "data/psi_knowledge"
+  },
+  "jurisdiction": {
+    "name": "Illinois",
+    "code": "IL",
+    "scope_label": "Illinois public-sector opportunity intelligence"
+  },
+  "operator": {
+    "display_name": "Tom",
+    "judgment_profile": "config/tom_judgment_profile.json",
+    "weekly_target": 5
+  },
+  "limits": {
+    "max_project_value": 100000000,
+    "max_project_label": "$100M"
+  },
+  "paths": {
+    "capabilities": "data/psi_knowledge/capabilities.json",
+    "qualifications": "data/psi_knowledge/qualifications.json",
+    "qualification_evidence": "data/psi_knowledge/qualification_evidence.json",
+    "operational_readiness": "data/psi_knowledge/operational_readiness.json",
+    "public_evidence": "data/psi_knowledge/public_evidence.json",
+    "client_profile": "data/psi_knowledge/client_profile.json",
+    "regulatory_rules": "data/regulatory/illinois_procurement_rules.json",
+    "signal_registry": "data/signal_sources/source_registry.json",
+    "procurement_registry": "data/procurement_sources/source_registry.json",
+    "verified_signals": "data/early_signal_cache/verified_signals.json",
+    "verified_procurement": "data/live_cache/verified_snapshot.json",
+    "hunt_cache": "data/hunt_cache/latest_hunt.json"
+  },
+  "surface": {
+    "production_controls": [
+      "hunt",
+      "refresh_bids",
+      "sources"
+    ],
+    "qa_controls": [
+      "cold_start",
+      "system_map"
+    ],
+    "production_mode": true
+  },
+  "portability": {
+    "portable_core": [
+      "evidence",
+      "story reconstruction",
+      "causal integrity",
+      "memory",
+      "source learning",
+      "decision compression",
+      "interaction audit"
+    ],
+    "replace_per_deployment": [
+      "company knowledge",
+      "qualification proof",
+      "operator judgment profile",
+      "jurisdiction rules",
+      "source registries",
+      "jurisdiction-specific collectors"
+    ],
+    "status": "GOLDEN MASTER BOUNDARY DEFINED \u2014 new jurisdictions still require authoritative adapters and rule packs"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-09-01",
+  "purpose": "Public qualification evidence that can support PSI pursuit triage without substituting for solicitation-specific internal verification.",
+  "records": [
+    {
+      "id": "Q-IL-DESIGNBUILD-PAST",
+      "category": "Past performance",
+      "label": "Illinois public-sector design-build past performance",
+      "status": "verified_public",
+      "applies_to": ["design-build", "K-12", "Illinois"],
+      "summary": "Performance Services was selected after a competitive RFQ/P for Clinton CUSD 15, described by PSI as Illinois' first public K-12 design-build project.",
+      "source_url": "https://www.performanceservices.com/project/clinton-cusd-15/",
+      "source_name": "Clinton CUSD 15 | Performance Services",
+      "limitations": "Strong Illinois K-12 design-build proof; not proof of every owner type, project size, or solicitation-specific experience threshold."
+    },
+    {
+      "id": "Q-IL-ARCHITECT",
+      "category": "Professional personnel",
+      "label": "Illinois-licensed architect publicly identified",
+      "status": "verified_public_limited",
+      "applies_to": ["architecture", "design-build", "Illinois"],
+      "summary": "PSI publicly identifies Alex Lopez, AIA, NCARB, LEED AP, as a Principal Architect - Director of Architecture with an active Illinois architect license listed on his profile.",
+      "source_url": "https://www.performanceservices.com/our-team/designers/alex-lopez/",
+      "source_name": "Alex Lopez | Performance Services",
+      "limitations": "Supports personnel capability only. PSI must verify assignment, current license status, entity-of-record requirements, and solicitation-specific professional-responsibility requirements."
+    },
+    {
+      "id": "Q-IL-PE",
+      "category": "Professional personnel",
+      "label": "Illinois Professional Engineer publicly identified",
+      "status": "verified_public_limited",
+      "applies_to": ["engineering", "energy", "HVAC", "Illinois"],
+      "summary": "PSI publicly identifies Illinois/Wisconsin Vice President Brian Ondyak as holding an Illinois Professional Engineer license and LEED AP credential.",
+      "source_url": "https://www.performanceservices.com/our-team/leadership/brian-ondyak/",
+      "source_name": "Brian Ondyak | Performance Services",
+      "limitations": "Supports existence of Illinois-licensed engineering leadership, not project assignment or every required engineering discipline."
+    },
+    {
+      "id": "Q-ENERGYSTAR-LEED",
+      "category": "Energy / sustainability credentials",
+      "label": "ENERGY STAR and LEED experience",
+      "status": "verified_public",
+      "applies_to": ["energy", "GESC", "ESPC", "LEED", "ENERGY STAR"],
+      "summary": "PSI publicly describes more than 154 client buildings certified through ENERGY STAR support and states that it employs LEED AP accredited professionals.",
+      "source_url": "https://www.performanceservices.com/guaranteed-performance/",
+      "source_name": "Guaranteed Performance | Performance Services",
+      "limitations": "Does not substitute for a solicitation requiring a named individual credential, current certification, or specific accreditation."
+    },
+    {
+      "id": "Q-INTEGRATED-STAFF",
+      "category": "Organizational capability",
+      "label": "Integrated architecture / engineering / construction team",
+      "status": "verified_public",
+      "applies_to": ["design-build", "architecture", "engineering", "construction"],
+      "summary": "PSI's public Illinois and team materials describe integrated planning, design and construction delivery and list a substantial architecture/design staff.",
+      "source_url": "https://www.performanceservices.com/illinois/",
+      "source_name": "Illinois | Performance Services",
+      "limitations": "Specific staffing availability, trade capacity, licenses, and project assignments remain internal verification items."
+    },
+    {
+      "id": "Q-PROJECT-PORTFOLIO-IL",
+      "category": "Past performance",
+      "label": "Illinois public-owner project portfolio",
+      "status": "verified_public",
+      "applies_to": ["Illinois", "K-12", "public sector", "energy", "solar", "design-build"],
+      "summary": "PSI's Illinois project index publicly lists multiple Illinois school-district projects across design-build, guaranteed energy savings, solar, and design/construction work.",
+      "source_url": "https://www.performanceservices.com/project/?state=illinois",
+      "source_name": "Illinois Projects | Performance Services",
+      "limitations": "Comparable-project fit must be checked against the exact owner type, scope, contract size, and required recency in a solicitation."
+    }
+  ],
+  "internal_required": [
+    {
+      "id": "QI-BONDING",
+      "label": "Bonding capacity",
+      "category": "Commercial capacity",
+      "trigger_terms": ["bond", "bonding", "performance bond", "payment bond"],
+      "default_status": "needs_internal_verification",
+      "note": "Never infer from public marketing materials. Verify against the exact project amount and bond form."
+    },
+    {
+      "id": "QI-INSURANCE",
+      "label": "Insurance limits",
+      "category": "Commercial capacity",
+      "trigger_terms": ["insurance", "liability", "professional liability", "workers compensation"],
+      "default_status": "needs_internal_verification",
+      "note": "Verify required limits and PSI coverage before treating an opportunity as qualified."
+    },
+    {
+      "id": "QI-FEDERAL",
+      "label": "Federal registrations / UEI / NAICS / contract vehicles",
+      "category": "Federal eligibility",
+      "trigger_terms": ["federal", "sam.gov", "sam registration", "uei", "naics"],
+      "default_status": "needs_internal_verification",
+      "note": "Federal eligibility must be verified internally for the specific procurement."
+    },
+    {
+      "id": "QI-DIVERSITY",
+      "label": "BEP / VBP / DBE / participation strategy",
+      "category": "Participation requirements",
+      "trigger_terms": ["bep", "vbp", "dbe", "minority participation", "veteran participation", "participation goal"],
+      "default_status": "needs_internal_verification",
+      "note": "Opportunity-specific participation requirements and PSI's compliance strategy require human verification."
+    },
+    {
+      "id": "QI-FINANCIAL",
+      "label": "Financial capacity / audited financials",
+      "category": "Financial capacity",
+      "trigger_terms": ["financial capacity", "financial statements", "audited financial", "net worth"],
+      "default_status": "needs_internal_verification",
+      "note": "Treat as internal confidential evidence; never infer."
+    },
+    {
+      "id": "QI-LICENSE-ASSIGNMENT",
+      "label": "Solicitation-specific Illinois professional licensure and assignment",
+      "category": "Professional eligibility",
+      "trigger_terms": ["licensed architect", "registered architect", "professional engineer", "licensed engineer", "licensure"],
+      "default_status": "needs_internal_verification",
+      "note": "Public personnel evidence can support plausibility, but PSI must confirm current license, entity, discipline, and assignment."
+    }
+  ]
+}

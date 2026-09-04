@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-09-01",
+  "source": "Thomas Carey discovery questionnaire + September 1 text conversation",
+  "planning_horizon_years": 5,
+  "primary_call_trigger": "Credible money dedicated or visibly moving toward execution",
+  "call_now_min_funding_score": 7.5,
+  "call_now_min_timing_score": 6,
+  "call_now_min_competitive_openness": 5,
+  "call_now_min_psi_fit": 7,
+  "call_now_min_need_score": 7,
+  "portfolio_need_terms": [
+    "deferred maintenance",
+    "multiple facilities",
+    "facility portfolio",
+    "mechanical replacement",
+    "hvac replacement",
+    "boiler replacement",
+    "controls replacement"
+  ],
+  "demographic_growth_terms": [
+    "population growth",
+    "growing population",
+    "demographic shift",
+    "capacity pressure",
+    "capacity need",
+    "infrastructure stress"
+  ],
+  "funding_sources_to_hunt": [
+    "adopted capital budgets",
+    "five-year capital improvement plans",
+    "bond authorizations and referenda",
+    "state and federal grants",
+    "Illinois EPA loan programs",
+    "public financing authorities",
+    "private third-party capital financing",
+    "lease and long-term financing arrangements",
+    "committee and board financing actions"
+  ],
+  "interpretation_rules": [
+    "Money is a call-now differentiator, not merely another feature.",
+    "A real need without execution money is normally WATCH rather than MOVE EARLY.",
+    "A funding path can be public or private; do not assume government appropriations are the only source.",
+    "Open Meetings Act records, committee minutes, agendas, resolutions, budgets, and five-year plans are first-class early-signal sources.",
+    "Multi-facility deferred-maintenance programs are strategically stronger than isolated repair calls.",
+    "Demographic growth can be an upstream cause of major capital improvement needs.",
+    "Architecture, engineering, project management, trades, and labor can all sit inside a PSI design-build budget.",
+    "Human Go/No-Go remains authoritative."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pursuit Intelligence Deployment Profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "profile_id",
+    "product",
+    "company",
+    "jurisdiction",
+    "operator",
+    "limits",
+    "paths",
+    "surface",
+    "portability"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "product": {
+      "type": "object"
+    },
+    "company": {
+      "type": "object"
+    },
+    "jurisdiction": {
+      "type": "object"
+    },
+    "operator": {
+      "type": "object"
+    },
+    "limits": {
+      "type": "object"
+    },
+    "paths": {
+      "type": "object"
+    },
+    "surface": {
+      "type": "object"
+    },
+    "portability": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "NAESCO-accredited ESCO",
+    "status": "verified_public",
+    "note": "Publicly stated by Performance Services; exact current accreditation should be revalidated before submission."
+  },
+  {
+    "name": "ENERGY STAR Partner / certification experience",
+    "status": "verified_public",
+    "note": "Publicly stated experience; project-level evidence to be linked."
+  },
+  {
+    "name": "LEED AP professionals",
+    "status": "verified_public",
+    "note": "Publicly stated; individual credentials await internal roster."
+  },
+  {
+    "name": "In-house architects / engineers / planners / construction / controls staff",
+    "status": "verified_public",
+    "note": "Public capability signal; licenses and individual resumes await internal evidence."
+  },
+  {
+    "name": "Illinois public-sector design-build past performance",
+    "status": "verified_public",
+    "note": "Public Illinois project evidence exists; build project-level evidence graph next."
+  },
+  {
+    "name": "Bonding capacity",
+    "status": "awaiting_tom",
+    "note": "Never infer."
+  },
+  {
+    "name": "Illinois professional licenses by solicitation",
+    "status": "awaiting_tom",
+    "note": "Must be verified against exact solicitation requirements."
+  },
+  {
+    "name": "Federal registrations / NAICS / UEI / contract vehicles",
+    "status": "awaiting_tom",
+    "note": "Needed before federal fit can be treated as qualified."
+  },
+  {
+    "name": "BEP/VBP/DBE participation strategy",
+    "status": "awaiting_tom",
+    "note": "Opportunity-specific participation goals must be checked."
+  }
+]
